@@ -80,7 +80,7 @@ jobs:
         GHALINT_LOG_COLOR: always
     - name: Run zizmor
       if: ${{ always() }}
-      uses: zizmorcore/zizmor-action@53290badfa369cb0bf7ad16342cb62c2fa47ac7b # v0.8.0
+      uses: zizmorcore/zizmor-action@1e39f8d373aa54ec2f761ee0c382a90848d21b38 # v0.10.0
       with:
         # Pinned rather than latest, for the same reason the actions themselves are:
         # a new zizmor release would otherwise start failing pull requests that
